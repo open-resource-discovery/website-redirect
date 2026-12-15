@@ -2,8 +2,9 @@
   <head>
     <script>
       var pathname = window.location.pathname;
+      var search = window.location.search || "";
       var hash = window.location.hash || "";
-      window.location.replace("https://open-resource-discovery.org" + pathname + hash);
+      window.location.replace("https://open-resource-discovery.org" + pathname + search + hash);
     </script>
   </head>
 </html>
